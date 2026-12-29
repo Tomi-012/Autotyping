@@ -1,0 +1,74 @@
+{"text": "hello", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 0}
+{"text": "a\nb\tc", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 1}
+{"text": "héllo wörld 日本語 😀", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 2}
+{"text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 3}
+{"text": " ", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 4}
+{"text": "", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 5}
+{"text": "  \n ", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 6}
+{"text": "\u001c", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 7}
+{"text": "line1\r\nline2", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 8}
+{"text": "The quick brown fox jumps over the lazy dog 0123456789 !@#$%^&*()", "method": "char", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 9}
+{"text": "hello", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 10}
+{"text": "a\nb\tc", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 11}
+{"text": "héllo wörld 日本語 😀", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 12}
+{"text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 13}
+{"text": " ", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 14}
+{"text": "", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 15}
+{"text": "  \n ", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 16}
+{"text": "\u001c", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 17}
+{"text": "line1\r\nline2", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 18}
+{"text": "The quick brown fox jumps over the lazy dog 0123456789 !@#$%^&*()", "method": "batch", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 19}
+{"text": "hello", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 20}
+{"text": "a\nb\tc", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 21}
+{"text": "héllo wörld 日本語 😀", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 22}
+{"text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 23}
+{"text": " ", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 24}
+{"text": "", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 25}
+{"text": "  \n ", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 26}
+{"text": "\u001c", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 27}
+{"text": "line1\r\nline2", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 28}
+{"text": "The quick brown fox jumps over the lazy dog 0123456789 !@#$%^&*()", "method": "keyboard", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 29}
+{"text": "abcdefghij", "method": "char", "delay": "2", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 30}
+{"text": "abcdefghij", "method": "char", "delay": "1", "stop_after": 1, "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 31}
+{"text": "abcdefghij", "method": "char", "delay": "0", "stop_after": 3, "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 32}
+{"text": "abcdefghij", "method": "char", "delay": "-3", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 33}
+{"text": "abcdefghij", "method": "char", "delay": "3.9", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 34}
+{"text": "abcdefghij", "method": "char", "delay": "abc", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 35}
+{"text": "abcdefghij", "method": "char", "delay": "", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 36}
+{"text": "abcdefghij", "method": "char", "speed": "-1", "delay": "0", "batch_size": "20", "batch_delay": "0.005", "id": 37}
+{"text": "abcdefghij", "method": "char", "speed": "abc", "delay": "0", "batch_size": "20", "batch_delay": "0.005", "id": 38}
+{"text": "abcdefghij", "method": "char", "batch_delay": "-0.5", "delay": "0", "speed": "0.001", "batch_size": "20", "id": 39}
+{"text": "abcdefghij", "method": "char", "batch_delay": "x", "delay": "0", "speed": "0.001", "batch_size": "20", "id": 40}
+{"text": "abcdefghij", "method": "batch", "delay": "2", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 41}
+{"text": "abcdefghij", "method": "batch", "delay": "1", "stop_after": 1, "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 42}
+{"text": "abcdefghij", "method": "batch", "delay": "0", "stop_after": 3, "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 43}
+{"text": "abcdefghij", "method": "batch", "delay": "-3", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 44}
+{"text": "abcdefghij", "method": "batch", "delay": "3.9", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 45}
+{"text": "abcdefghij", "method": "batch", "delay": "abc", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 46}
+{"text": "abcdefghij", "method": "batch", "delay": "", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 47}
+{"text": "abcdefghij", "method": "batch", "speed": "-1", "delay": "0", "batch_size": "20", "batch_delay": "0.005", "id": 48}
+{"text": "abcdefghij", "method": "batch", "speed": "abc", "delay": "0", "batch_size": "20", "batch_delay": "0.005", "id": 49}
+{"text": "abcdefghij", "method": "batch", "batch_delay": "-0.5", "delay": "0", "speed": "0.001", "batch_size": "20", "id": 50}
+{"text": "abcdefghij", "method": "batch", "batch_delay": "x", "delay": "0", "speed": "0.001", "batch_size": "20", "id": 51}
+{"text": "abcdefghij", "method": "keyboard", "delay": "2", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 52}
+{"text": "abcdefghij", "method": "keyboard", "delay": "1", "stop_after": 1, "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 53}
+{"text": "abcdefghij", "method": "keyboard", "delay": "0", "stop_after": 3, "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 54}
+{"text": "abcdefghij", "method": "keyboard", "delay": "-3", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 55}
+{"text": "abcdefghij", "method": "keyboard", "delay": "3.9", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 56}
+{"text": "abcdefghij", "method": "keyboard", "delay": "abc", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 57}
+{"text": "abcdefghij", "method": "keyboard", "delay": "", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 58}
+{"text": "abcdefghij", "method": "keyboard", "speed": "-1", "delay": "0", "batch_size": "20", "batch_delay": "0.005", "id": 59}
+{"text": "abcdefghij", "method": "keyboard", "speed": "abc", "delay": "0", "batch_size": "20", "batch_delay": "0.005", "id": 60}
+{"text": "abcdefghij", "method": "keyboard", "batch_delay": "-0.5", "delay": "0", "speed": "0.001", "batch_size": "20", "id": 61}
+{"text": "abcdefghij", "method": "keyboard", "batch_delay": "x", "delay": "0", "speed": "0.001", "batch_size": "20", "id": 62}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "1", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 63}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "3", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 64}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "5", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 65}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "50", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 66}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "0", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 67}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "-4", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 68}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "2.9", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 69}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "abc", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 70}
+{"text": "abcdefghijklmnopqrstuvwxyz", "method": "batch", "batch_size": "", "delay": "0", "speed": "0.001", "batch_delay": "0.005", "id": 71}
+{"text": "abc", "method": "zzz", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 72}
+{"text": "abc", "method": "", "delay": "0", "speed": "0.001", "batch_size": "20", "batch_delay": "0.005", "id": 73}

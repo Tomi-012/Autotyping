@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "templates": {
+    "Salam": "Halo\nDunia\t\"q\" \\ é 日本 😀 \u0001 ",
+    "Kosong2": "  spasi  ",
+    "a/b": "x"
+  }
+}
